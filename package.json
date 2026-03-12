@@ -32,6 +32,8 @@
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/three": "^0.183.1",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.35",
     "jest": "^30.3.0",
     "ts-jest": "^29.4.6"
   }
